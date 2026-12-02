@@ -1,0 +1,28 @@
+# MRI dataset and archives
+/data/
+*.nii
+*.nii.gz
+*.tar
+*.tar.gz
+
+# Training outputs and model weights
+/runs/
+/checkpoints/
+/wandb/
+*.pt
+*.pth
+*.ckpt
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+.env
+.env.*
+
+# OS metadata
+.DS_Store
+._*
