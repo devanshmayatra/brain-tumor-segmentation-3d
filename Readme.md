@@ -24,9 +24,9 @@ The static preview uses the same camera and scale across each row. Zoom varies
 between tumor regions. Download an HTML demo and open it locally to rotate,
 zoom, and toggle the surfaces.
 
-- [Interactive 3D demo · case 1](figures/demo/tumor_comparison_01.html)
-- [Interactive 3D demo · case 2](figures/demo/tumor_comparison_02.html)
-- [Interactive 3D demo · case 3](figures/demo/tumor_comparison_03.html)
+- [Interactive 3D demo · case 1]([figures/demo/tumor_comparison_01.html](https://devanshmayatra.github.io/brain-tumor-segmentation-3d/figures/demo/tumor_comparison_01.html))
+- [Interactive 3D demo · case 2]([figures/demo/tumor_comparison_02.html](https://devanshmayatra.github.io/brain-tumor-segmentation-3d/figures/demo/tumor_comparison_02.html))
+- [Interactive 3D demo · case 3]([figures/demo/tumor_comparison_03.html](https://devanshmayatra.github.io/brain-tumor-segmentation-3d/figures/demo/tumor_comparison_03.html))
 
 ## Dataset
 
